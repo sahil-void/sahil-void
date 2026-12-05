@@ -360,15 +360,13 @@ function finalize() {
   write("hero.svg", hero());
   cfg.tiles.forEach((t, i) => write(`tile-${i + 1}.svg`, tile(t, i)));
   cfg.projects.forEach((p, i) => write(`repo-${i + 1}.svg`, repoCard(p, i)));
-  let data;
-  try {
-    data = await getDays();
-  } catch (e) {
-    console.error("Could not load live data, using sample:", e.message);
-    data = await (async () => { delete process.env.GITHUB_TOKEN; return getDays(); })();
-  }
+  // If a token is set and the fetch fails, let the run fail so the last good cards stay.
+  const data = await getDays();
   write("heatmap.svg", heatmap(data));
   write("activity.svg", activity(data));
   finalize();
   console.log(`Wrote cards to ${OUT} (${data.sample ? "sample" : "live"} data)`);
-})();
+})().catch((e) => {
+  console.error("Card generation failed:", e.message);
+  process.exit(1);
+});
