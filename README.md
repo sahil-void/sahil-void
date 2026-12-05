@@ -1,10 +1,10 @@
 <div align="center">
 
-[![Sahil builds.](cards/hero.a5a4f7a7.svg)](https://codecampus.dpdns.org/)
+[![Sahil builds.](cards/hero.d57f97b5.svg)](https://codecampus.dpdns.org/)
 
-[![Starting small, in blue](cards/heatmap.2473c812.svg)](cards/heatmap.2473c812.svg)
+[![Starting small, in blue](cards/heatmap.eb5866cc.svg)](cards/heatmap.eb5866cc.svg)
 
-[![Last 12 months on GitHub](cards/activity.97f2e7d1.svg)](cards/activity.97f2e7d1.svg)
+[![Last 12 months on GitHub](cards/activity.4324df77.svg)](cards/activity.4324df77.svg)
 
 [![BUILD](cards/tile-1.ebc1fba9.svg)](https://github.com/sahil-void?tab=repositories)
 [![LIVE](cards/tile-2.33ab8fc2.svg)](https://codecampus.dpdns.org/)
@@ -15,6 +15,6 @@
 [![ScamQuest](cards/repo-1.c10f8512.svg)](https://github.com/sahil-void/ScamQuest)
 [![CodeCampus](cards/repo-2.b4ce5720.svg)](https://github.com/sahil-void/CodeCampus)<br>
 [![calculator](cards/repo-3.e2befd52.svg)](https://github.com/sahil-void/calculator)
-[![sahil-void](cards/repo-4.39694532.svg)](https://github.com/sahil-void/sahil-void)
+[![sahil-void](cards/repo-4.cb5a31ee.svg)](https://github.com/sahil-void/sahil-void)
 
 </div>
